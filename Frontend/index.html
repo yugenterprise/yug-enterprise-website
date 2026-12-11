@@ -3,322 +3,212 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/png" href="https://res.cloudinary.com/df2zeuwt2/image/upload/v1773378068/logo_hzudh7.jpg">
-
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "Organization",
- "name": "Yug Enterprise",
- "url": "https://yugenterprisekodinar.com",
- "logo": "https://res.cloudinary.com/df2zeuwt2/image/upload/v1773378068/logo_hzudh7.jpg"
-}
-</script>
-
 <title>Yug Enterprise | Industrial Safety & Power Tools Supplier</title>
 <meta name="description" content="Yug Enterprise – Trusted supplier of industrial safety equipment, power tools, welding machines and tools-tackles in Gujarat.">
-<meta name="keywords" content="industrial safety equipment, power tools, welding machines, tools tackles, Yug Enterprise Gujarat">
-
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --primary:#0f172a;
-  --secondary:#f59e0b;
-  --light:#f8fafc;
-  --dark:#020617;
-}
-*{box-sizing:border-box;font-family:Arial,system-ui}
-body{margin:0;background:var(--light);color:#111}
+:root{--bg:#06141f;--teal:#2dd4bf;--orange:#ff7a1a;--ice:#e8f4f5;--mute:#9fbac2;--glass:rgba(255,255,255,.07);--line:rgba(255,255,255,.16)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ice);overflow-x:hidden;
+  background:radial-gradient(circle at 10% 15%,#0f766e66,transparent 35%),radial-gradient(circle at 90% 45%,#c2410c55,transparent 30%),radial-gradient(circle at 20% 80%,#1d4ed855,transparent 35%),var(--bg)}
+h1,h2,h3{line-height:1.15;margin:0 0 14px}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:34px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{width:min(1160px,92%);margin:auto}
+section{padding:90px 0}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+#bar{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--teal),var(--orange));z-index:20}
 
-/* HEADER */
-header{
-  background:var(--dark);
-  color:white;
-  padding:16px 40px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-}
-header h1{margin:0;font-size:22px}
-nav a{
-  color:white;
-  text-decoration:none;
-  margin:0 12px;
-  font-size:15px;
-}
-nav a:hover{color:var(--secondary)}
+header{position:fixed;top:14px;left:0;right:0;z-index:10}
+header .glass{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 22px;background:rgba(6,20,31,.65)}
+.logo{font-weight:800;font-size:22px}
+nav a{margin-left:22px}
+nav a:hover{color:var(--teal)}
+#menu{display:none;font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:10px;padding:6px 14px}
 
-/* HERO */
-.hero{
-  height:85vh;
-  background:
-    linear-gradient(rgba(2,6,23,.75),rgba(2,6,23,.75)),
-    url("images/DSC07278.JPG.jpeg");
-  background-size:cover;
-  background-position:center;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  color:white;
-  padding:20px;
-}
-.hero h2{
-  font-size:44px;
-  max-width:900px;
-  margin:auto;
-}
-.hero p{
-  font-size:18px;
-  max-width:800px;
-  margin:20px auto;
-  color:#e5e7eb;
-}
-.hero a{
-  display:inline-block;
-  margin:10px;
-  padding:14px 32px;
-  border-radius:6px;
-  text-decoration:none;
-  font-weight:bold;
-}
-.btn-primary{
-  background:var(--secondary);
-  color:#111;
-}
-.btn-outline{
-  border:2px solid var(--secondary);
-  color:var(--secondary);
-}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:130px;
+  background:linear-gradient(180deg,rgba(6,20,31,.6),var(--bg)),url("images/DSC07278.JPG.jpeg") center/cover}
+.hero .glass{padding:clamp(24px,5vw,56px);max-width:820px}
+h1{font-size:clamp(38px,5.5vw,68px);font-weight:800}
+.btn{display:inline-block;margin:10px 10px 0 0;padding:14px 28px;border-radius:50px;border:1px solid var(--teal);font:600 17px Outfit,Arial,sans-serif;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #ff7a1a55}
+.hot{background:linear-gradient(120deg,var(--orange),#ffb347);border-color:transparent;color:#1a0d02}
 
-/* SECTION */
-.section{
-  padding:70px 20px;
-  max-width:1200px;
-  margin:auto;
-}
-.section h2{
-  text-align:center;
-  font-size:32px;
-  margin-bottom:40px;
-  color:var(--primary);
-}
+.marquee{overflow:hidden;white-space:nowrap;padding:20px 0;border-block:1px solid var(--line);background:var(--glass)}
+.marquee div{display:inline-block;animation:slide 90s linear infinite;font-size:26px;font-weight:600;color:var(--mute)}
+.marquee span{margin:0 40px}
+@keyframes slide{to{transform:translateX(-50%)}}
 
-/* ABOUT */
-.about{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:40px;
-  align-items:center;
-}
-.about img{
-  width:100%;
-  border-radius:12px;
-}
-.about p{
-  line-height:1.7;
-  font-size:16px;
-  color:#334155;
-}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.three{grid-template-columns:repeat(3,1fr)}
+.card{padding:28px;transition:border-color .3s,transform .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chip{padding:7px 16px;border-radius:50px;border:1px solid var(--line);background:var(--glass)}
+.big{justify-content:center}.big .chip{font-size:19px;font-weight:600;padding:12px 22px}
+.num{font-size:52px;font-weight:800;color:var(--teal);line-height:1}
 
-/* CATEGORIES */
-.categories{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:25px;
-}
-.card{
-  background:white;
-  border-radius:12px;
-  overflow:hidden;
-  box-shadow:0 10px 25px rgba(0,0,0,.08);
-  transition:.3s;
-}
-.card:hover{transform:translateY(-6px)}
-.card img{
-  width:100%;
-  height:160px;
-  object-fit:cover;
-}
-.card h3{
-  padding:16px;
-  margin:0;
-  font-size:18px;
-  color:var(--primary);
-}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:22px;background:#0c2433}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.1)}
+.tile h3{position:absolute;left:10px;right:10px;bottom:10px;margin:0;padding:12px 14px;font-size:19px;background:rgba(6,20,31,.6)}
 
-/* WHY US */
-.why{
-  background:var(--primary);
-  color:white;
-}
-.why-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:25px;
-}
-.why-box{
-  background:#020617;
-  padding:25px;
-  border-radius:10px;
-}
-.why-box h3{color:var(--secondary)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.about img{width:100%;border-radius:22px;border:1px solid var(--line)}
+details{padding:18px 24px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:600}
+form{padding:32px;display:grid;gap:14px}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:#0b2231;color:var(--ice);font:inherit}
+footer{text-align:center;padding:40px 20px 100px;border-top:1px solid var(--line);color:var(--mute)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:9;margin:0}
 
-/* CTA */
-.cta{
-  background:var(--secondary);
-  text-align:center;
-  padding:60px 20px;
-}
-.cta h2{margin-bottom:10px}
-.cta a{
-  background:#111;
-  color:white;
-  padding:14px 30px;
-  border-radius:6px;
-  text-decoration:none;
-  display:inline-block;
-  margin-top:15px;
-}
-
-/* FOOTER */
-footer{
-  background:#020617;
-  color:#cbd5f5;
-  text-align:center;
-  padding:30px 20px;
-  line-height:1.6;
-}
-footer a{color:var(--secondary);text-decoration:none}
-
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .7s}
+.js .reveal.show{opacity:1;transform:none}
 @media(max-width:900px){
-  .about{grid-template-columns:1fr}
-  .hero h2{font-size:32px}
+  .about,.three{grid-template-columns:1fr}
+  .grid:not(.three){grid-template-columns:1fr 1fr}
+  #menu{display:block}
+  nav{display:none;width:100%}
+  nav.open{display:block}
+  nav a{display:block;margin:0;padding:8px 0}
 }
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
-
 <body>
+<div id="bar"></div>
 
-<!-- HEADER -->
-<header>
-  <h1>Yug Enterprise</h1>
+<header><div class="wrap glass">
+  <a class="logo" href="index.html">Yug Enterprise</a>
+  <button id="menu" aria-expanded="false">Menu</button>
   <nav>
-    <a href="index.html">Home</a>
-    <a href="products.html">Products</a>
-    <a href="gallery.html">Gallery</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="brochure.pdf" target="_blank">📄 View Brochure</a>
+    <a href="index.html">Home</a><a href="products.html">Products</a><a href="gallery.html">Gallery</a>
+    <a href="about.html">About</a><a href="contact.html">Contact</a><a href="brochure.pdf" target="_blank">Brochure</a>
   </nav>
-</header>
+</div></header>
 
-<!-- HERO -->
-<section class="hero">
-  <div>
-    <h2>Industrial Safety Equipment, Power Tools, Cutting-Welding Solutions Etc.</h2>
-    <p>
-      Authorized distributor of UDYOGI, KPT and D&H Secheron, and other trusted industrial brands, professionally serving all industrial plants, infrastructure projects, and industries across Saurashtra.
-    </p>
-    <a href="products.html" class="btn-primary">View Products</a>
-    <a href="contact.html" class="btn-outline">Get Quote</a>
+<div class="hero"><div class="wrap">
+  <div class="glass">
+    <h1>Industrial Safety Equipment, Power Tools, Cutting-Welding Solutions Etc.</h1>
+    <p>Authorized distributor of UDYOGI, D&amp;H Secheron, Hillson, KPT and other trusted industrial brands, serving industrial plants and infrastructure projects across Saurashtra.</p>
+    <a href="#products" class="btn hot">View Products</a>
+    <a href="#quote" class="btn">Get Quote</a>
   </div>
-</section>
+</div></div>
 
-<!-- ABOUT -->
-<section class="section">
-  <h2>About Yug Enterprise</h2>
-  <div class="about">
-    <img src="images\YUG R.jpg" alt="Industrial Safety">
-    <p>
-      <strong>Jayendra M. Barad & Ranjit P. Chavda</strong><br><br>
-      We, Yug Enterprise has been serving industries with commitment and professionalism for over 10 years.
-We are dedicated to providing reliable products from trusted brands, ensuring maximum safety and performance.
-Our focus is on building long-term relationships through honest business practices and excellent customer support.
-With a wide product range and ready stock availability, we ensure quick dispatch and dependable service every time.
-    </p>
-  </div>
-</section>
+<div class="marquee" aria-label="Brands we deal in"><div><span>UDYOGI</span><span>D&amp;H Sécheron</span><span>Hillson</span><span>KPT</span><span>Makita</span><span>Bosch</span><span>Taparia</span><span>Messer</span><span>Kanex</span><span>Ingco</span><span>Freemans</span><span>Usha Martin</span><span>Rajlaxmi</span><span>DongCheng</span><span>Kepro</span><span>Xtra Power</span><span>JK Super Drive</span><span>Turtle</span><span>Mi-Safe</span><span>M-Saif</span><span>Agarson</span><span>Galvanisers India</span><span>Yuri</span><span>Uber Stitch</span><span>UDYOGI</span><span>D&amp;H Sécheron</span><span>Hillson</span><span>KPT</span><span>Makita</span><span>Bosch</span><span>Taparia</span><span>Messer</span><span>Kanex</span><span>Ingco</span><span>Freemans</span><span>Usha Martin</span><span>Rajlaxmi</span><span>DongCheng</span><span>Kepro</span><span>Xtra Power</span><span>JK Super Drive</span><span>Turtle</span><span>Mi-Safe</span><span>M-Saif</span><span>Agarson</span><span>Galvanisers India</span><span>Yuri</span><span>Uber Stitch</span></div></div>
 
-<!-- CATEGORIES -->
-<section class="section">
+<section><div class="wrap grid three">
+  <div class="glass card reveal"><div class="num" data-to="10">10</div>Years+ of industrial service</div>
+  <div class="glass card reveal"><div class="num" data-to="9">9</div>Product categories</div>
+  <div class="glass card reveal"><div class="num" data-to="4">4</div>Authorised distributorships</div>
+</div></section>
+
+<section id="products"><div class="wrap">
   <h2>Our Product Categories</h2>
-  <div class="categories">
-    <div class="card">
-      <img src="images\POWERTOOLS.jpg">
-      <h3>Power Tools</h3>
-    </div>
-    <div class="card">
-      <img src="images\SAFETYITEM.jpg">
-      <h3>Safety Items</h3>
-    </div>
-    <div class="card">
-      <img src="images\cuttingwelding.jpg">
-      <h3>Cutting Welding</h3>
-    </div>
-    <div class="card">
-      <img src="images\toolstackles.png">
-      <h3>Tools Tackles</h3>
-    </div>
-    <div class="card">
-      <img src="images\firesafety.png">
-      <h3>Fire Safety</h3>
+  <div class="grid">
+    <a class="tile reveal" href="products.html"><img src="images/POWERTOOLS.jpg" alt=""><h3 class="glass">Power Tools</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/SAFETYITEM.jpg" alt=""><h3 class="glass">Safety Items</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/cuttingwelding.jpg" alt=""><h3 class="glass">Cutting Welding</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/toolstackles.png" alt=""><h3 class="glass">Tools Tackles</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/firesafety.png" alt=""><h3 class="glass">Fire Safety</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/roadsafety.png" alt=""><h3 class="glass">Road Safety</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/loto.jpg" alt=""><h3 class="glass">Loto Products</h3></a>
+    <a class="tile reveal" href="products.html"><img src="images/reggering.webp" alt=""><h3 class="glass">Lifting Equipment</h3></a>
   </div>
-  <div class="card">
-      <img src="images\roadsafety.png">
-      <h3>Road Safety</h3>
-      </div>
-      <div class="card">
-      <img src="images\loto.jpg">
-      <h3>Loto Products</h3>
-      </div>
-      <div class="card">
-      <img src="images\reggering.webp">
-      <h3>Lifting Equipment</h3>
-      </div>
-</section>
+</div></section>
 
-<!-- WHY US -->
-<section class="section why">
-  <h2 style="color:white">Why Choose Yug Enterprise</h2>
-  <div class="why-grid">
-    <div class="why-box">
-      <h3>✔ Authorized Distributor</h3>
-      <p>Trusted Udyogi, D&H Secheron, KPT and industrial brands.</p>
-    </div>
-    <div class="why-box">
-      <h3>✔ Quality Assurance</h3>
-      <p>Certified & industrial-grade products.</p>
-    </div>
-    <div class="why-box">
-      <h3>✔ Industry Experience</h3>
-      <p>Cement plants & infrastructure projects.</p>
-    </div>
-    <div class="why-box">
-      <h3>✔ Fast Support</h3>
-      <p>Quick response and reliable service.</p>
-    </div>
+<section><div class="wrap about">
+  <img class="reveal" src="images/YUG R.jpg" alt="Yug Enterprise">
+  <div class="glass card reveal">
+    <h2>About Yug Enterprise</h2>
+    <p><strong>Jayendra M. Barad &amp; Ranjit P. Chavda</strong></p>
+    <p>Yug Enterprise has been serving industries with commitment and professionalism for over 10 years. We provide reliable products from trusted brands, ensuring maximum safety and performance.</p>
+    <p>We build long-term relationships through honest business practices and excellent support. Wide range and ready stock mean quick dispatch and dependable service.</p>
   </div>
-</section>
+</div></section>
 
-<!-- CTA -->
-<section class="cta">
-  <h2>Need Industrial Safety or Power Tools?</h2>
-  <p>Contact Yug Enterprise today for expert guidance.</p>
-  <a href="https://wa.me/919979612228" target="_blank">WhatsApp Now</a>
-</section>
+<section><div class="wrap">
+  <h2>Complete Product Range</h2><details class="glass reveal"><summary>Safety PPE</summary><div class="chips"><span class="chip">Helmets</span><span class="chip">Goggles</span><span class="chip">Face shields</span><span class="chip">Ear plugs and muffs</span><span class="chip">Safety gloves</span><span class="chip">Safety shoes</span><span class="chip">Respirators</span><span class="chip">Safety harness</span><span class="chip">Retractable blocks</span><span class="chip">Rope and webbing slings</span><span class="chip">Rescue tripod</span><span class="chip">Arc flash kit</span><span class="chip">Fire proximity suit</span><span class="chip">Chemical suit</span><span class="chip">Eye wash and shower</span><span class="chip">SCBA set</span><span class="chip">Gas detectors</span><span class="chip">Spill kits</span></div></details><details class="glass reveal"><summary>Fire Safety</summary><div class="chips"><span class="chip">ABC / CO2 / Foam / DCP extinguishers</span><span class="chip">Modular extinguisher</span><span class="chip">Hydrant valve</span><span class="chip">Hose pipe and reel</span><span class="chip">Hose box</span><span class="chip">Fire bucket and stand</span><span class="chip">Fire blanket</span><span class="chip">Fire alarm and panel</span><span class="chip">Hooter</span><span class="chip">Smoke detector</span><span class="chip">Sprinkler</span><span class="chip">Emergency exit light</span></div></details><details class="glass reveal"><summary>Road Safety</summary><div class="chips"><span class="chip">Cones</span><span class="chip">Speed breakers</span><span class="chip">Rumble strips</span><span class="chip">Convex and dome mirrors</span><span class="chip">Road studs</span><span class="chip">Solar blinker</span><span class="chip">Boom barrier</span><span class="chip">Water barrier</span><span class="chip">Spring posts</span><span class="chip">Wheel chock</span><span class="chip">Cable protector</span><span class="chip">Fencing net</span></div></details><details class="glass reveal"><summary>Cutting &amp; Welding</summary><div class="chips"><span class="chip">Welding machine</span><span class="chip">Electrodes</span><span class="chip">Cutting torch</span><span class="chip">Regulators</span><span class="chip">Flashback arrestor</span><span class="chip">Welding cable and holder</span><span class="chip">Nozzles</span><span class="chip">Hose pipe</span><span class="chip">Leather gloves and apron</span><span class="chip">Cutting and grinding wheels</span></div></details><details class="glass reveal"><summary>Power Tools</summary><div class="chips"><span class="chip">Angle grinder</span><span class="chip">Drill and hammer drill</span><span class="chip">Breaker</span><span class="chip">Impact wrench</span><span class="chip">Blower</span><span class="chip">Marble and ply cutter</span><span class="chip">Cut-off machine</span><span class="chip">Chainsaw</span><span class="chip">Vibrator</span><span class="chip">Spray gun</span><span class="chip">Colour blender</span></div></details><details class="glass reveal"><summary>Tools &amp; Tackles</summary><div class="chips"><span class="chip">Spanners</span><span class="chip">Box and T spanners</span><span class="chip">Pliers</span><span class="chip">Screwdrivers</span><span class="chip">Hammers</span><span class="chip">Files</span><span class="chip">Hacksaw</span><span class="chip">Allen keys</span><span class="chip">Drill bits</span><span class="chip">Hole saw</span><span class="chip">Measuring tape</span><span class="chip">Tile puller</span></div></details><details class="glass reveal"><summary>Lifting, Marine, LOTO &amp; Others</summary><div class="chips"><span class="chip">Chain block</span><span class="chip">D shackle</span><span class="chip">Wire rope sling</span><span class="chip">Life jacket</span><span class="chip">Life buoy ring</span><span class="chip">LOTO lock / tag / kit</span><span class="chip">First aid kit</span><span class="chip">Rain suit</span><span class="chip">Torch</span><span class="chip">Megaphone</span><span class="chip">Electric siren</span><span class="chip">Barricade tape</span></div></details>
+</div></section>
 
-<!-- FOOTER -->
+<section><div class="wrap">
+  <h2>Our Esteemed Clients</h2>
+  <div class="chips big reveal"><span class="chip">Adani Cement</span><span class="chip">UltraTech Cement</span><span class="chip">Grasim (Aditya Birla)</span><span class="chip">Hathi Cement</span><span class="chip">Sidhee Cement</span><span class="chip">Shapoorji Pallonji</span><span class="chip">AFCONS</span><span class="chip">APM Terminals</span><span class="chip">Swan Defence &amp; Heavy Industries</span><span class="chip">GHCL</span><span class="chip">Aegis</span><span class="chip">RSPL</span><span class="chip">HPLNG</span><span class="chip">IndoAsia Copper</span><span class="chip">CC Logix</span></div>
+</div></section>
+
+<section><div class="wrap about">
+  <div class="glass card reveal"><h3>Our Mission</h3>To deliver top-quality industrial and safety products with exceptional customer service, creating safer workplaces through reliable, innovative and competitively priced equipment.</div>
+  <div class="glass card reveal"><h3>Our Vision</h3>To become a leading industrial safety and equipment provider in the region by improving quality, expanding our range and building long-term relationships.</div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Why Choose Us</h2>
+  <div class="grid">
+    <div class="glass card reveal"><h3>Authorized Distributor</h3>Trusted Udyogi, D&amp;H Secheron, KPT and industrial brands.</div>
+    <div class="glass card reveal"><h3>Quality Assurance</h3>Certified &amp; industrial-grade products.</div>
+    <div class="glass card reveal"><h3>Industry Experience</h3>Cement plants &amp; infrastructure projects.</div>
+    <div class="glass card reveal"><h3>Fast Support</h3>Quick response and reliable service.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How to Order</h2>
+  <div class="grid three">
+    <div class="glass card reveal"><div class="num">1</div><h3>Send requirement</h3>Tell us the product and quantity.</div>
+    <div class="glass card reveal"><div class="num">2</div><h3>Get quotation</h3>We reply with options and price.</div>
+    <div class="glass card reveal"><div class="num">3</div><h3>Receive material</h3>We dispatch after you confirm.</div>
+  </div>
+</div></section>
+
+<section id="quote"><div class="wrap about">
+  <div>
+    <h2>Quick Enquiry</h2>
+    <details class="glass"><summary>Which brands do you supply?</summary>Authorised distributor of UDYOGI, D&amp;H Secheron, Hillson and KPT. We also deal in Makita, Bosch, Taparia, Messer, Kanex and more.</details>
+    <details class="glass"><summary>Which areas do you serve?</summary>Industries and projects across Saurashtra.</details>
+    <details class="glass"><summary>Where are you located?</summary>10, Beside Mahadev Complex, Veraval Highway Road, Kodinar.</details>
+  </div>
+  <form class="glass" id="enquiry">
+    <input id="name" placeholder="Your name" aria-label="Your name" required>
+    <select id="cat" aria-label="Category"><option>Power Tools</option><option>Safety Items</option><option>Cutting Welding</option><option>Tools Tackles</option><option>Fire Safety</option><option>Road Safety</option><option>Loto Products</option><option>Lifting Equipment</option><option>Marine Items</option><option>Other</option></select>
+    <textarea id="msg" rows="4" placeholder="Product and quantity" aria-label="Product and quantity" required></textarea>
+    <button class="btn hot">Send on WhatsApp</button>
+  </form>
+</div></section>
+
 <footer>
-  <p>
-    📞 +91 99796 12228 / +91 99243 29629<br>
-    📧 <a href="mailto:yug.enterprise2228@gmail.com">yug.enterprise2228@gmail.com</a><br>
-    📍 10, Beside Mahadev Complex, Veraval Highway Road, Kodinar – Gir Somnath
-  </p>
+  <p><a href="tel:+919979612228">+91 99796 12228</a> / <a href="tel:+919924329629">+91 99243 29629</a><br>
+  <a href="mailto:yug.enterprise2228@gmail.com">yug.enterprise2228@gmail.com</a><br>
+  10, Beside Mahadev Complex, Veraval Highway Road, Kodinar – 362720, Gir Somnath<br>
+  Jayendra M. Barad &amp; Ranjit P. Chavda<br>GST No. 24AUAPB3074H1Z5</p>
   <p>© 2026 Yug Enterprise | All Rights Reserved</p>
 </footer>
+<a class="btn hot wa" href="https://wa.me/919979612228" target="_blank">WhatsApp</a>
 
+<script>
+const $ = id => document.getElementById(id);
+$('menu').onclick = () => $('menu').setAttribute('aria-expanded', document.querySelector('nav').classList.toggle('open'));
+addEventListener('scroll', () => {
+  $('bar').style.width = scrollY / (document.body.scrollHeight - innerHeight) * 100 + '%';
+});
+if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(list => list.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('show');
+    io.unobserve(e.target);
+    const n = e.target.querySelector('[data-to]');
+    if (n) { let i = 0; const t = setInterval(() => { n.textContent = ++i + '+'; if (i >= n.dataset.to) clearInterval(t); }, 90); }
+  }), {threshold: .15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+}
+$('enquiry').onsubmit = e => {
+  e.preventDefault();
+  const text = `Name: ${$('name').value}\nCategory: ${$('cat').value}\nRequirement: ${$('msg').value}`;
+  window.open('https://wa.me/919979612228?text=' + encodeURIComponent(text), '_blank');
+};
+</script>
 </body>
 </html>
-<!DOCTYPE html>
-<html lang="en">
