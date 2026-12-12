@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gallery | Yug Enterprise – Industrial Visits &amp; Shop</title>
+<link rel="icon" href="images/yug-logo.png">
 <meta name="description" content="Yug Enterprise gallery: shop photos, industrial visits, safety week events and expo visits.">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -84,23 +85,53 @@ footer{text-align:center;padding:40px 20px 100px;border-top:1px solid var(--line
 dialog{width:min(920px,94vw);padding:16px;border:1px solid var(--line);border-radius:22px;background:#06141f;color:var(--ice);text-align:center}
 dialog::backdrop{background:rgba(0,0,0,.8);backdrop-filter:blur(8px)}
 dialog img{max-width:100%;max-height:64vh;border-radius:14px}
+
+/* TOP BAR + MAIN BAR */
+.topbar{background:#04101a;font-size:15px;position:relative;z-index:11}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:46px}
+.topbar b{color:var(--orange)}
+.tr{display:flex;gap:26px;align-items:center;background:linear-gradient(120deg,var(--orange),#ff9a3d);color:#1a0d02;font-weight:600;padding:11px 0 11px 56px;margin-right:calc(50% - 50vw);padding-right:calc(50vw - 50%);clip-path:polygon(28px 0,100% 0,100% 100%,0 100%)}
+.tr a:hover{text-decoration:underline}
+header{position:sticky;top:0;left:auto;right:auto;z-index:10;background:rgba(6,20,31,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+header .bar{display:flex;align-items:center;gap:22px;flex-wrap:wrap;min-height:74px}
+.logo{margin-right:auto;font-size:24px}
+.sbox{display:flex;border:1px solid var(--orange);border-radius:50px;overflow:hidden;background:var(--glass)}
+.sbox input{width:190px;border:0;background:none;padding:10px 16px;color:var(--ice);font:inherit}
+.sbox input:focus-visible{outline:none}
+.sbox button{border:0;background:none;color:var(--orange);padding:0 14px;cursor:pointer;font-size:17px}
+.dl{margin:0;padding:11px 22px;border-radius:6px;font-size:16px}
+.mob{display:none}
+.hero{padding-top:70px}
+@media(max-width:1100px){.sbox{display:none}}
+@media(max-width:900px){.topbar .tl{display:none}.tr{margin:0;padding:11px 16px;clip-path:none;width:100%;justify-content:center;gap:18px}.dl{display:none}.mob{display:block}header .bar{gap:10px}}
+
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{height:54px;width:auto;display:block}
+.logo span{font-size:21px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.soc{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(6,20,31,.16);padding:0}
+.soc:hover{background:#06141f;color:var(--orange);text-decoration:none}
+@media(max-width:900px){.tr{flex-wrap:wrap}.logo img{height:46px}.logo span{font-size:17px}}
+@media(max-width:600px){.tr .em{display:none}}
 </style>
 </head>
 <body>
 <div id="bar"></div>
 
-<header><div class="wrap glass">
-  <a class="logo" href="index.html">Yug Enterprise</a>
+<div class="topbar"><div class="wrap">
+  <span class="tl">Welcome to <b>Yug Enterprise</b> – Quality Products. Trusted Service.</span>
+  <span class="tr"><a href="tel:+919979612228">☎ +91 99796 12228</a><a class="em" href="mailto:yug.enterprise2228@gmail.com">✉ yug.enterprise2228@gmail.com</a><a class="soc" href="https://www.instagram.com/yugenterprisekodinar/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a class="soc" href="https://www.linkedin.com/in/yug-enterprise-90b543402" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.1c.6-1 1.9-1.9 3.8-1.9 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V21h-4z"/></svg></a></span>
+</div></div>
+<header><div class="wrap bar">
+  <a class="logo" href="index.html" aria-label="Yug Enterprise home"><img src="images/yug-logo.png" alt="Yug Enterprise logo"><span>Enterprise</span></a>
   <button id="menu" aria-expanded="false">Menu</button>
-  <nav>
-    <a href="index.html">Home</a><a href="products.html">Products</a><a href="gallery.html" style="color:var(--teal)" aria-current="page">Gallery</a>
-    <a href="about.html">About</a><a href="contact.html">Contact</a><a href="brochure.pdf" target="_blank">Brochure</a>
-  </nav>
+  <nav><a href="index.html">Home</a><a href="products.html">Products</a><a href="gallery.html" style="color:var(--teal)" aria-current="page">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="mob" href="brochure.pdf" target="_blank">Brochure</a></nav>
+  <form class="sbox" action="products.html" role="search"><input name="q" type="search" placeholder="Search products" aria-label="Search products"><button aria-label="Search">&#9906;</button></form>
+  <a class="btn hot dl" href="brochure.pdf" target="_blank">Download Brochure</a>
 </div></header>
 
 <div class="hero"><div class="wrap"><div class="glass">
   <h1>Our Gallery</h1>
-  <p>Our shop, stock of safety equipment, industrial visits and events.<s/p>
+  <p>Our shop, stock of safety equipment, industrial visits and events.</p>
 </div></div></div>
 
 <section><div class="wrap">
